@@ -1,0 +1,17 @@
+{
+  "name": "Wortkartei B1",
+  "short_name": "Wortkartei",
+  "description": "B1 Almanca kelime kartları: Almanca → Türkçe quiz ve kelime listesi, çevrimdışı çalışır.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E7EBF2",
+  "theme_color": "#2545B3",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
